@@ -6,6 +6,7 @@ I build AI agents and the infrastructure behind them: LLM gateways, MCP servers,
 
 - [mcp-guardrails](https://github.com/alanlekah/mcp-guardrails): sits between an AI agent and its MCP servers: per-agent tool permissions, human approval for risky calls, and an audit log.
 - [prompt-trap](https://github.com/alanlekah/prompt-trap): finds instructions aimed at an AI hidden in web pages, emails and documents, before they reach a prompt.
+- [pickup-detector](https://github.com/alanlekah/pickup-detector): listens to a phone line on hold and tells when a real person picks up, not music, a recording or a menu.
 - [ships-open](https://github.com/alanlekah/ships-open): follows cruise ships live and alerts your phone when the casino and shops should open. Running at [shipsopen.com](https://shipsopen.com).
 - [wemo-matter-bridge](https://github.com/alanlekah/wemo-matter-bridge): keeps Wemo plugs working with Google Home after their cloud service ended.
 
